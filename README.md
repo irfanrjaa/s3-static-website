@@ -1,4 +1,4 @@
-# Static Website on AWS S3
+g Static Website on AWS S3
 
 A simple static website hosted on Amazon S3 using static website hosting. I built this to practice S3, bucket policies, Git and GitHub.
 
@@ -58,3 +58,14 @@ Note: S3 website endpoints support only HTTP, not HTTPS.
 - I typed `.aws.com` instead of `.amazonaws.com` in the URL and got a DNS error. It was a typo, not an S3 problem.
 - GitHub rejected my password when I tried to push. I learned that GitHub needs a Personal Access Token instead of a password.
 - I forgot `git remote add origin` at first, so `git push` had no destination.
+
+## Screenshots
+
+### 1. Before the bucket policy (403 Forbidden)
+![403 Forbidden](screenshots/1-403-forbidden.png)
+
+### 2. Files uploaded to S3
+![Files uploaded](screenshots/2-files-uploaded.png)
+
+### 3. Live website
+![Live website](screenshots/3-live-website.png)

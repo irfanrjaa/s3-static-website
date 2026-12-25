@@ -1,3 +1,4 @@
 *.pem
 .env
 .aws/
+*:Zone.Identifier
