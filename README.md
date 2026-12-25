@@ -1,4 +1,4 @@
-g Static Website on AWS S3
+# Static Website on AWS S3
 
 A simple static website hosted on Amazon S3 using static website hosting. I built this to practice S3, bucket policies, Git and GitHub.
 
